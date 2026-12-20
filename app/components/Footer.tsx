@@ -73,7 +73,7 @@ const Footer: React.FC = () => {
             <ul className="mt-5 space-y-3 text-sm text-ink-soft">
               <li>
                 <a href="tel:+14346025401" className="hover:text-accent-bright">
-                  +1 434 602 5401
+                  +1 437 602 5401
                 </a>
               </li>
               <li>
