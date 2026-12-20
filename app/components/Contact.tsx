@@ -130,8 +130,8 @@ function Contact(): JSX.Element {
                 <span className="text-accent-bright">
                   <PhoneIcon />
                 </span>
-                <a href="tel:+14346025401" className="text-sm hover:text-accent-bright">
-                  +1 434 602 5401
+                <a href="tel:+14376025401" className="text-sm hover:text-accent-bright">
+                  +1 437 602 5401
                 </a>
               </div>
               <div className="flex items-center gap-3 text-ink-soft">
