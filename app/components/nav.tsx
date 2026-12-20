@@ -103,10 +103,10 @@ export default function MainNav() {
       <NavbarContent justify="end">
         <NavbarItem className="hidden lg:flex">
           <Link
-            href="tel:+14346025401"
+            href="tel:+14376025401"
             className="mono text-[0.7rem] font-medium tracking-tight text-ink-soft transition-colors hover:text-ink"
           >
-            +1 434 602 5401
+            +1 437 602 5401
           </Link>
         </NavbarItem>
         <NavbarItem>
